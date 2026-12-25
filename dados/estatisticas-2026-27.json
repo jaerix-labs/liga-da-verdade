@@ -5905,7 +5905,7 @@
             "penaltis_contra": 0
           },
           "data_jogo": "2026-10-11T13:00:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:30Z",
           "adversario_id": 39079,
           "mandante": true
         },
@@ -6123,7 +6123,7 @@
       "remates_area_adversario": 176,
       "penaltis_a_favor": 3,
       "penaltis_contra": 1,
-      "ultima_atualizacao": "2026-12-23T15:30:34Z",
+      "ultima_atualizacao": "2026-12-25T15:28:30Z",
       "posicao": 9
     },
     "56950": {
@@ -12046,7 +12046,7 @@
             "penaltis_contra": 0
           },
           "data_jogo": "2026-10-11T18:45:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:25Z",
           "adversario_id": 94394,
           "mandante": false
         },
@@ -12212,7 +12212,7 @@
         }
       },
       "jogos_analisados": 14,
-      "ultima_atualizacao": "2026-12-16T03:27:55Z",
+      "ultima_atualizacao": "2026-12-25T15:28:25Z",
       "faltas_cometidas": 158,
       "faltas_sofridas": 160,
       "amarelos_propria_equipa": 20,
@@ -12955,7 +12955,7 @@
             "penaltis_contra": 0
           },
           "data_jogo": "2026-10-11T15:15:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:22Z",
           "adversario_id": 92692,
           "mandante": true
         },
@@ -13121,7 +13121,7 @@
         }
       },
       "jogos_analisados": 14,
-      "ultima_atualizacao": "2026-12-13T23:29:12Z",
+      "ultima_atualizacao": "2026-12-25T15:28:22Z",
       "faltas_cometidas": 177,
       "faltas_sofridas": 166,
       "amarelos_propria_equipa": 30,
@@ -13258,7 +13258,7 @@
             "penaltis_contra": 1
           },
           "data_jogo": "2026-10-11T18:45:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:25Z",
           "adversario_id": 69715,
           "mandante": true
         },
@@ -13424,7 +13424,7 @@
         }
       },
       "jogos_analisados": 14,
-      "ultima_atualizacao": "2026-12-17T14:51:57Z",
+      "ultima_atualizacao": "2026-12-25T15:28:25Z",
       "faltas_cometidas": 172,
       "faltas_sofridas": 198,
       "amarelos_propria_equipa": 23,
@@ -16591,7 +16591,7 @@
             "penaltis_contra": 0
           },
           "data_jogo": "2026-10-11T15:15:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:22Z",
           "adversario_id": 80778,
           "mandante": false
         },
@@ -16757,7 +16757,7 @@
         }
       },
       "jogos_analisados": 14,
-      "ultima_atualizacao": "2026-12-16T03:27:52Z",
+      "ultima_atualizacao": "2026-12-25T15:28:22Z",
       "faltas_cometidas": 230,
       "faltas_sofridas": 156,
       "amarelos_propria_equipa": 31,
@@ -18186,7 +18186,7 @@
             "penaltis_contra": 0
           },
           "data_jogo": "2026-10-11T13:00:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:30Z",
           "adversario_id": 55248,
           "mandante": false
         },
@@ -18392,7 +18392,7 @@
         }
       },
       "jogos_analisados": 16,
-      "ultima_atualizacao": "2026-12-21T17:34:28Z",
+      "ultima_atualizacao": "2026-12-25T15:28:30Z",
       "faltas_cometidas": 140,
       "faltas_sofridas": 187,
       "amarelos_propria_equipa": 33,
@@ -18872,7 +18872,7 @@
             "penaltis_contra": 0
           },
           "data_jogo": "2026-10-11T15:30:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:33Z",
           "adversario_id": 34824,
           "mandante": false
         },
@@ -19078,7 +19078,7 @@
         }
       },
       "jogos_analisados": 16,
-      "ultima_atualizacao": "2026-12-20T14:03:42Z",
+      "ultima_atualizacao": "2026-12-25T15:28:33Z",
       "faltas_cometidas": 179,
       "faltas_sofridas": 227,
       "amarelos_propria_equipa": 23,
@@ -20930,7 +20930,7 @@
             "penaltis_contra": 0
           },
           "data_jogo": "2026-10-11T13:00:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:27Z",
           "adversario_id": 45036,
           "mandante": false
         },
@@ -21136,7 +21136,7 @@
         }
       },
       "jogos_analisados": 16,
-      "ultima_atualizacao": "2026-12-21T17:34:28Z",
+      "ultima_atualizacao": "2026-12-25T15:28:27Z",
       "faltas_cometidas": 226,
       "faltas_sofridas": 172,
       "amarelos_propria_equipa": 36,
@@ -21959,7 +21959,7 @@
             "penaltis_contra": 0
           },
           "data_jogo": "2026-10-11T13:00:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:27Z",
           "adversario_id": 56099,
           "mandante": true
         },
@@ -22165,7 +22165,7 @@
         }
       },
       "jogos_analisados": 16,
-      "ultima_atualizacao": "2026-12-21T17:34:28Z",
+      "ultima_atualizacao": "2026-12-25T15:28:27Z",
       "faltas_cometidas": 173,
       "faltas_sofridas": 168,
       "amarelos_propria_equipa": 31,
@@ -23331,7 +23331,7 @@
             "penaltis_contra": 0
           },
           "data_jogo": "2026-10-11T15:30:00.000Z",
-          "revisto_em": "2026-10-12T17:20:37Z",
+          "revisto_em": "2026-12-25T15:28:33Z",
           "adversario_id": 43334,
           "mandante": true
         },
@@ -23537,7 +23537,7 @@
         }
       },
       "jogos_analisados": 16,
-      "ultima_atualizacao": "2026-12-20T14:03:42Z",
+      "ultima_atualizacao": "2026-12-25T15:28:33Z",
       "faltas_cometidas": 218,
       "faltas_sofridas": 163,
       "amarelos_propria_equipa": 39,
@@ -37752,7 +37752,7 @@
       "penaltis_contra": 0
     }
   },
-  "gerado_em": "2026-12-24T15:25:41Z",
+  "gerado_em": "2026-12-25T15:28:33Z",
   "pedidos_usados_nesta_corrida": 37,
   "correcoes_detectadas": [
     {
